@@ -14,7 +14,7 @@ O script realiza o cálculo completo do salário de um funcionário, considerand
 - Desconto de IR
 - Salário líquido
 
-  ## Objetivo 
+  ## 🚀 Objetivo 
 
 O objetivo não é ser um sistema avançado, mas sim aplicar fundamentos de Python como:
 
